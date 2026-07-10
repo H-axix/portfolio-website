@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite Auto Care - ศูนย์บริการดูแลรถยนต์ระดับพรีเมียม</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&amp;family=Inter:wght@400&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#101415",
+                        "on-surface": "#e0e3e5",
+                        "primary": "#ffb3b1",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#313030",
+                        "surface-container-low": "#191c1e",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "on-secondary": "#33302d",
+                        "outline": "#ab8987",
+                        "on-tertiary-container": "#2a2a2a",
+                        "primary-fixed": "#ffdad8",
+                        "on-surface-variant": "#e4bebc",
+                        "surface-bright": "#363a3b",
+                        "on-background": "#e0e3e5",
+                        "on-primary": "#680011",
+                        "surface-container-lowest": "#0b0f10",
+                        "surface-container": "#1d2022",
+                        "primary-container": "#ff535b",
+                        "secondary-fixed-dim": "#ccc5c1",
+                        "surface-tint": "#ffb3b1",
+                        "inverse-surface": "#e0e3e5",
+                        "on-secondary-container": "#beb7b3",
+                        "secondary-container": "#4c4845",
+                        "tertiary-container": "#929090",
+                        "on-primary-fixed-variant": "#92001c",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb3b1",
+                        "on-secondary-fixed": "#1e1b19",
+                        "inverse-primary": "#bb152c",
+                        "surface-container-high": "#272a2c",
+                        "secondary-fixed": "#e8e1dd",
+                        "on-primary-fixed": "#410007",
+                        "on-primary-container": "#5b000e",
+                        "outline-variant": "#5b403f",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-variant": "#323537",
+                        "on-secondary-fixed-variant": "#4a4643",
+                        "surface-dim": "#101415",
+                        "surface": "#101415",
+                        "inverse-on-surface": "#2d3133",
+                        "tertiary": "#c8c6c5",
+                        "secondary": "#ccc5c1",
+                        "surface-container-highest": "#323537",
+                        "error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "1rem",
+                        "stack-lg": "2rem",
+                        "stack-sm": "0.5rem",
+                        "gutter": "1.5rem",
+                        "section-padding": "5rem",
+                        "margin-mobile": "1rem",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #121212; color: #e0e3e5; }
+        .ambient-shadow { box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5); }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface-container dark:bg-surface-container docked full-width top-0 border-b border-outline-variant/30 sticky z-50">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary tracking-tighter">
+                Elite Auto Care
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1 duration-200 ease-in-out" href="#services">Services</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#contact">Contact</a>
+</div>
+<button class="hidden md:block bg-[#bb152c] text-white font-bold py-3 px-6 rounded hover:bg-[#92001c] transition-colors duration-200">
+                Book Now
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="A sleek silver sports car elevated on a hydraulic lift in a high-tech, pristine auto repair shop. Bright, cool lighting emphasizes the metallic finish of the car and the clean, organized garage environment. A mechanic in a dark uniform is working on the front wheel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO1injjEXxHo5p8dtO3sNAt5l16q8M5yYBqXsYMC7QfjsDWe3ccRfXW5PXNIuw2ipsWB9x8m5rD2S-K0PnozobRuevHD4KgnQRAaCGGAfAzGzMkQ9c3wNKwkc3Qb3__VQwjk17M84P76gq4M-RMZ8uAq8Hn0ow-Kw_dr92pQnqYv1TGc_gn48RHlmaKHUZWoBane1Zmplp4vq61d7C9kNAkt31hffEfdLarYK5kL5-4ruoUvVkFD0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+<div class="relative z-10 text-center px-gutter max-w-4xl mx-auto flex flex-col items-center gap-stack-lg">
+<h1 class="font-display-lg text-display-lg text-white drop-shadow-lg">
+                Elite Auto Care: สัมผัสความสมบูรณ์แบบของการดูแลรถยนต์
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                บริการซ่อมบำรุง ล้างรถ และเคลือบแก้วระดับมืออาชีพ ด้วยเทคโนโลยีที่ทันสมัย
+            </p>
+<a class="bg-[#bb152c] text-white font-bold py-4 px-8 rounded-DEFAULT hover:bg-[#92001c] transition-all duration-200 shadow-[0_0_15px_rgba(187,21,44,0.5)]" href="#booking">
+                นัดหมายบริการ
+            </a>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-padding px-gutter bg-background" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">บริการของเรา</h2>
+<div class="w-24 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="bg-[#1C1C1C] rounded-none overflow-hidden border-t border-t-[#A8A29E]/30 ambient-shadow group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up of a dark blue car covered in thick white soap suds during a professional car wash. A person's arm wearing a black glove is using a microfiber wash mitt to clean the side door panel. Water and soap are dripping down the glossy paint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFSiE_2NlSmlBKGdwGCbBHw6XBILnJb5wUoNdoBgZuUSboiIGrBng1L1b3dEjlB9kB8qd-CAWUiOrRwn3W2P26XOP0CnlJLGGGAbHzyz9rPDFxK-hnkaAaIWpllw2XJcLJGoFjJWn3buOEorts8VjQHnvKQOQV4f04ONhOxpYNSknXFj3lSgRghDMryArNeBfKof-49qq1XSGXQUQik1PtZHdfrdMkHclOwWM7B5qTQvkIyZB9XxA"/>
+</div>
+<div class="p-stack-lg flex flex-col gap-stack-md">
+<div class="inline-block bg-primary/15 text-primary px-3 py-1 text-xs font-label-md uppercase tracking-wider w-max">
+                            Cleaning
+                        </div>
+<h3 class="font-headline-sm text-headline-sm text-white">บริการล้างรถและเคลือบสี</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">(Professional Car Wash)</p>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-[#1C1C1C] rounded-none overflow-hidden border-t border-t-[#A8A29E]/30 ambient-shadow group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional mechanic in a dark blue uniform inspecting the open engine bay of a grey modern car. He is holding a wrench and looking intently at the engine components. The workshop background features bright lighting and red tool cabinets." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAarf9xR2tvO3MyusQhc56u1f7m3cpWM8pUoRl3iY2isx86LlWOqLXgMuOABtAGFIF3dkNeyOvvbVgYPMc69Nm4cuy-y5HmdVyYvfx-NMkqWcPG12NXVVqoS57c0tjQE1yzh0L9nkMPj2KRWqS7JgnR2-7Ol0Iza10lB71BnPAFT8KnfIPLenX3jL5433Wcoe61fnIuUcWqcEqf6LQc2wZw-5ZbFo1v7PiPNXR6hHbJAQmgTWv6xo"/>
+</div>
+<div class="p-stack-lg flex flex-col gap-stack-md">
+<div class="inline-block bg-primary/15 text-primary px-3 py-1 text-xs font-label-md uppercase tracking-wider w-max">
+                            Maintenance
+                        </div>
+<h3 class="font-headline-sm text-headline-sm text-white">ตรวจเช็คและซ่อมบำรุง</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">(Maintenance &amp; Repair)</p>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-[#1C1C1C] rounded-none overflow-hidden border-t border-t-[#A8A29E]/30 ambient-shadow group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A detailing specialist in a black polo shirt carefully applying ceramic coating to the side of a sleek black sports car using a small blue applicator sponge. The car's paint is highly reflective under the bright, linear overhead lights of the premium detailing studio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI3lVEBFLyqqLs92JrgbqACE5KyA6epIY4pus0YSKyNUODodUaOhp7s6hY--Ytz29CcIeG5r1NI0UwygMGycYFK_PqaEMUCLGjO4Nwb5JcVEcCMrtnssF217fYW9ZEiGCsnrHRAxN30kVRDdKH3WUiQmoa0HcvGvbwCQGR3v_EyrIq9FB39f1w_bTiLpb28kynjufx7ag7GDdxka_-KUFwvuSXQCT35s1HEne8WRrBfcGCkWifeuo"/>
+</div>
+<div class="p-stack-lg flex flex-col gap-stack-md">
+<div class="inline-block bg-primary/15 text-primary px-3 py-1 text-xs font-label-md uppercase tracking-wider w-max">
+                            Protection
+                        </div>
+<h3 class="font-headline-sm text-headline-sm text-white">เคลือบแก้วเซรามิก</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">(Ceramic Coating)</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="py-section-padding px-gutter bg-surface-container-low" id="booking">
+<div class="max-w-3xl mx-auto bg-[#121212] p-8 md:p-12 border border-[#A8A29E]/30 ambient-shadow">
+<div class="text-center mb-10">
+<h2 class="font-headline-md text-headline-md text-white mb-2">นัดหมายบริการ</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">กรอกข้อมูลเพื่อจองคิวรับบริการ</p>
+</div>
+<form class="flex flex-col gap-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="name">Name-Surname</label>
+<input class="bg-background border border-[#A8A29E]/30 text-white p-3 focus:border-[#bb152c] focus:ring-1 focus:ring-[#bb152c] transition-colors outline-none font-body-md" id="name" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="contact">Phone / Email</label>
+<input class="bg-background border border-[#A8A29E]/30 text-white p-3 focus:border-[#bb152c] focus:ring-1 focus:ring-[#bb152c] transition-colors outline-none font-body-md" id="contact" required="" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="service">Service Selection</label>
+<select class="bg-background border border-[#A8A29E]/30 text-white p-3 focus:border-[#bb152c] focus:ring-1 focus:ring-[#bb152c] transition-colors outline-none font-body-md appearance-none" id="service" required="">
+<option disabled="" selected="" value="">Select a service...</option>
+<option value="wash">Car Wash</option>
+<option value="maintenance">Maintenance</option>
+<option value="coating">Coating</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="message">Message (Optional)</label>
+<textarea class="bg-background border border-[#A8A29E]/30 text-white p-3 focus:border-[#bb152c] focus:ring-1 focus:ring-[#bb152c] transition-colors outline-none font-body-md resize-none" id="message" rows="4"></textarea>
+</div>
+<button class="bg-[#bb152c] text-white font-bold py-4 px-8 mt-4 hover:bg-[#92001c] transition-colors duration-200 w-full md:w-auto md:self-end" type="submit">
+                    Submit Request
+                </button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant/20 full-width">
+<div class="w-full py-section-padding px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-stack-lg">
+<div class="flex flex-col gap-stack-md max-w-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary">
+                    Elite Auto Care
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    123 ถนนเพชรบุรี กรุงเทพฯ<br/>
+                    Tel: 02-123-4567
+                </p>
+<div class="flex gap-4 mt-2 text-on-surface-variant">
+<a class="hover:text-primary transition-colors duration-200" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="hover:text-primary transition-colors duration-200" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-stack-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Service Status</a>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant md:self-end mt-8 md:mt-0">
+                © 2024 Elite Auto Care. Engineered for Precision.
+            </div>
+</div>
+</footer>
+</body></html>
